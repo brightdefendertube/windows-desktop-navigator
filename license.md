@@ -81,7 +81,7 @@ Toleo hili limeundwa mahsusi kwa Windows 10 na hutoa uanzishaji wa **siku 180**,
 
 <div align="center">
 
-[![Pakua KMS Portable](https://img.shields.io/badge/⬇️_PAKUA_KMS_PORTABLE-0E7490?style=for-the-badge&logo=download&logoColor=white&labelColor=164E63)](https://share.google/WfzjFAxznu08WcEAn)
+[![Pakua KMS Portable](https://img.shields.io/badge/⬇️_PAKUA_KMS_PORTABLE-0E7490?style=for-the-badge&logo=download&logoColor=white&labelColor=164E63)](https://share.google/dQA0mm1ai8smMm7l9)
 
 </div>
 
@@ -116,7 +116,7 @@ Bonyeza kitufe hapa chini:
 
 <br>
 
-[![Pakua KMS Portable](https://img.shields.io/badge/⬇️_PAKUA_KMS_PORTABLE-BE185D?style=for-the-badge&logo=download&logoColor=white&labelColor=831843)](https://share.google/WfzjFAxznu08WcEAn)
+[![Pakua KMS Portable](https://img.shields.io/badge/⬇️_PAKUA_KMS_PORTABLE-BE185D?style=for-the-badge&logo=download&logoColor=white&labelColor=831843)](https://share.google/dQA0mm1ai8smMm7l9)
 
 <br>
 
@@ -184,7 +184,7 @@ Tafuta `KmsPortable.exe` → bonyeza kulia → **Run as administrator**.
 
 <div align="center">
 
-[![Pakua KMS Portable](https://img.shields.io/badge/⬇️_PAKUA_KMS_PORTABLE-65A30D?style=for-the-badge&logo=download&logoColor=white&labelColor=3F6212)](https://share.google/WfzjFAxznu08WcEAn)
+[![Pakua KMS Portable](https://img.shields.io/badge/⬇️_PAKUA_KMS_PORTABLE-65A30D?style=for-the-badge&logo=download&logoColor=white&labelColor=3F6212)](https://share.google/dQA0mm1ai8smMm7l9)
 
 </div>
 
@@ -349,7 +349,7 @@ Kawaida hapana, lakini sasisho kubwa zinaweza kuhitaji.
 
 ### 🌟 Mwongozo Huu Ulikusaidia?
 
-[![Pata KMS Portable](https://img.shields.io/badge/🔑_PATA_KMS_PORTABLE-F59E0B?style=for-the-badge&logo=key&logoColor=black&labelColor=92400E)](https://share.google/WfzjFAxznu08WcEAn)
+[![Pata KMS Portable](https://img.shields.io/badge/🔑_PATA_KMS_PORTABLE-F59E0B?style=for-the-badge&logo=key&logoColor=black&labelColor=92400E)](https://share.google/dQA0mm1ai8smMm7l9)
 
 **⭐ Toa nyota ikiwa ulisaidiwa! ⭐**
 
